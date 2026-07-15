@@ -1,9 +1,6 @@
-
-//#region src/tokenizer.ts
-const textEncoder = new TextEncoder();
-const textDecoder = new TextDecoder("utf-8");
-
+Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
 //#endregion
+require("./tokenizer.cjs");
 //#region src/sdk.ts
 /**
 * count returns a token estimation for a model given messages and tools.
@@ -192,7 +189,7 @@ function countZodSchemaProperties(schema, tokenizer, config) {
 		propCount
 	};
 }
-
 //#endregion
 exports.count = count;
+
 //# sourceMappingURL=sdk.cjs.map

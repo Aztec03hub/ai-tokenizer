@@ -1,2 +1,21 @@
-import { a as special_tokens, i as pat_str, n as name, o as stringEncoder, t as binaryEncoder } from "./p50k_base-DGZouYFc.cjs";
-export { binaryEncoder, name, pat_str, special_tokens, stringEncoder };
+declare namespace p50k_base_d_exports {
+  export { binaryEncoder, name, pat_str, special_tokens, stringEncoder };
+}
+/**
+ * P50K_BASE encoding
+ * Auto-generated - DO NOT EDIT
+ *
+ * Optimized dual-storage format:
+ * - String tokens: 49,936 (JSON.parse for fast init)
+ * - Binary tokens: 344 (binary search)
+ * - Total tokens: 50,280
+ * - Pattern: 's|'t|'re|'ve|'m|'ll|'d| ?\p{L}+| ?\p{N}+| ?[^\s\p{L}\p{N}]+|\s+(?!\S)|\s+
+ * - Special tokens: 1
+ */
+declare const name = "p50k_base";
+declare const pat_str = "'s|'t|'re|'ve|'m|'ll|'d| ?\\p{L}+| ?\\p{N}+| ?[^\\s\\p{L}\\p{N}]+|\\s+(?!\\S)|\\s+";
+declare const special_tokens: Record<string, number>;
+declare const stringEncoder: Record<string, number>;
+declare const binaryEncoder: Array<[Uint8Array, number]>;
+//#endregion
+export { binaryEncoder, name, pat_str, special_tokens, stringEncoder, p50k_base_d_exports as t };

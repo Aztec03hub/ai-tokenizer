@@ -1,7 +1,8 @@
-const require_cl100k_base = require('./cl100k_base-D_vPND1M.cjs');
-const require_claude = require('./claude-DOio3HkC.cjs');
-const require_o200k_base = require('./o200k_base-DIIzTav8.cjs');
-const require_p50k_base = require('./p50k_base-DCXXx6dw.cjs');
+Object.defineProperty(exports, Symbol.toStringTag, { value: 'Module' });
+const require_cl100k_base = require('./cl100k_base.cjs');
+const require_claude = require('./claude.cjs');
+const require_o200k_base = require('./o200k_base.cjs');
+const require_p50k_base = require('./p50k_base.cjs');
 
 Object.defineProperty(exports, 'cl100k_base', {
   enumerable: true,
